@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Management Partners | Digital Media Network</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+:root{--bg:#071021;--card:#0d1a33;--gold:#d4af37;--light:#f3e5ab;--gray:#b0b8c8}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:var(--bg);color:#fff;font-family:'Montserrat','Cairo',sans-serif;line-height:1.6}
+header{background:rgba(7,16,33,.95);padding:15px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99;border-bottom:1px solid rgba(212,175,55,.2)}
+.logo{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.3rem;color:var(--gold)}
+.logo span{display:block;font-size:.65rem;color:var(--gray);letter-spacing:2px}
+nav a{color:#fff;text-decoration:none;margin:0 12px;font-weight:700}
+nav a:hover{color:var(--gold)}
+.btn-lang{background:0 0;border:1px solid var(--gold);color:var(--gold);padding:5px 14px;border-radius:5px;cursor:pointer;font-weight:700;font-family:'Cairo',sans-serif}
+.hero{text-align:center;padding:80px 5% 60px;background:radial-gradient(circle at top,#12264a 0%,var(--bg) 70%)}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:4px 16px;border-radius:50px;font-size:.85rem;margin-bottom:15px;font-weight:700}
+.hero h1{font-size:2.4rem;margin-bottom:15px;color:var(--light)}
+.hero p{max-width:720px;margin:0 auto 30px;color:var(--gray)}
+.cta{background:var(--gold);color:var(--bg);padding:14px 32px;text-decoration:none;font-weight:900;border-radius:6px;display:inline-block;font-size:1.05rem;transition:.3s}
+.cta:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(212,175,55,.3)}
+section{padding:60px 8%}
+h2{text-align:center;font-size:2rem;color:var(--gold);margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card,.legal,.contact-box{background:var(--card);padding:28px;border-radius:10px;border:1px solid rgba(212,175,55,.15)}
+.card h3,.legal h3{color:var(--gold);margin-bottom:10px}
+.card p,.legal p,.contact-box p{color:var(--gray);font-size:.95rem}
+.legal{margin-bottom:15px;border-left:4px solid var(--gold)}
+[dir=rtl] .legal{border-left:none;border-right:4px solid var(--gold)}
+.contact-box{max-width:600px;margin:0 auto;text-align:center;border:1px solid rgba(212,175,55,.3)}
+.contact-box p{margin-bottom:25px}
+footer{background:#040a14;padding:30px;text-align:center;border-top:1px solid rgba(212,175,55,.2);color:var(--gray);font-size:.85rem}
+@media(max-width:768px){nav{display:none}.hero h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">VIP <span>MANAGEMENT PARTNERS</span></div>
+<nav>
+<a href="#about" data-ar="من نحن" data-en="About">About</a>
+<a href="#services" data-ar="خدماتنا" data-en="Services">Services</a>
+<a href="#legal" data-ar="السياسات" data-en="Policies">Policies</a>
+<a href="#contact" data-ar="تواصل معنا" data-en="Contact">Contact</a>
+</nav>
+<button class="btn-lang" onclick="toggleLang()" id="lBtn">عربي</button>
+</header>
+
+<section class="hero" id="about">
+<div class="badge">DIGITAL MEDIA NETWORK & MCN</div>
+<h1 data-ar="شريكك الاستراتيجي في إدارة وحماية المحتوى الرقمي" data-en="Strategic Digital Rights & Content Management">Strategic Digital Rights & Content Management</h1>
+<p data-ar="VIP Management Partners شبكة إعلامية رقمية متخصصة في حماية حقوق الملكية الفكرية، إدارة الأصول، وتعظيم عوائد صناع المحتوى والشركات عبر فيسبوك، إنستغرام، ويوتيوب." data-en="VIP Management Partners is a Digital Media Network specialized in intellectual property protection, digital rights management, and revenue optimization across Facebook, Instagram, and YouTube.">VIP Management Partners is a Digital Media Network specialized in intellectual property protection, digital rights management, and revenue optimization across Facebook, Instagram, and YouTube.</p>
+<a href="https://facebook.com" target="_blank" class="cta" data-ar="انضم إلى شبكتنا عبر فيسبوك" data-en="Partner With Us on Facebook">Partner With Us on Facebook</a>
+</section>
+
+<section id="services">
+<h2 data-ar="خدماتنا" data-en="Our Services">Our Services</h2>
+<div class="grid">
+<div class="card"><h3 data-ar="حماية حقوق الملكية" data-en="Rights Management">Rights Management</h3><p data-ar="مراقبة المحتوى على مدار الساعة لحذف النسخ المسروقة أو تحصيل أرباحها الإعلانية لصالحك." data-en="24/7 content monitoring to claim ad revenue or remove unauthorized re-uploads.">24/7 content monitoring to claim ad revenue or remove unauthorized re-uploads.</p></div>
+<div class="card"><h3 data-ar="تعظيم الأرباح" data-en="Monetization">Monetization</h3><p data-ar="تفعيل وزيادة العوائد المالية من الفيديوهات والمقاطع الصوتية باستراتيجيات شفافة." data-en="Maximizing financial returns from video and audio assets transparently.">Maximizing financial returns from video and audio assets transparently.</p></div>
+<div class="card"><h3 data-ar="إدارة القنوات والصفحات" data-en="Channel Management">Channel Management</h3><p data-ar="دعم فني متكامل وحل مشكلات السياسات لضمان نمو مستدام وآمن لمنصاتك." data-en="Full technical support and policy compliance for sustainable growth.">Full technical support and policy compliance for sustainable growth.</p></div>
+</div>
+</section>
+
+<section id="legal">
+<h2 data-ar="السياسات وحقوق الملكية" data-en="Privacy & Copyright">Privacy & Copyright</h2>
+<div class="legal"><h3 data-ar="حقوق الملكية الفكرية (DMCA)" data-en="Intellectual Property Policy (DMCA)">Intellectual Property Policy (DMCA)</h3><p data-ar="تلتزم VIP Management Partners بقوانين حماية حقوق النشر الدولية. جميع الأعمال المدارة مملوكة حصرياً للشركة أو مفوضة بموجب عقود وكالة رسمية سارية." data-en="VIP Management Partners complies with international copyright laws. All managed works are exclusively owned or authorized under valid agency agreements.">VIP Management Partners complies with international copyright laws. All managed works are exclusively owned or authorized under valid agency agreements.</p></div>
+<div class="legal"><h3 data-ar="سياسة الخصوصية" data-en="Privacy Policy">Privacy Policy</h3><p data-ar="تُستخدم البيانات وروابط القنوات المقدمة إلينا حصرياً لتقييم الشراكة وتقديم خدمات إدارة الحقوق، ولا تتم مشاركتها مع أي أطراف خارجية." data-en="Contact details and channel links are used solely for partnership evaluation and rights management services, and are never shared with third parties.">Contact details and channel links are used solely for partnership evaluation and rights management services, and are never shared with third parties.</p></div>
+</section>
+
+<section id="contact">
+<h2 data-ar="تواصل معنا" data-en="Contact Us">Contact Us</h2>
+<div class="contact-box">
+<p data-ar="لطلبات الانضمام للشبكة، إدارة الحقوق، أو الاستفسارات التجارية، تواصل مع فريقنا مباشرة عبر صفحتنا الرسمية على فيسبوك." data-en="For network partnership requests, rights management, or business inquiries, message our team directly via our official Facebook page.">For network partnership requests, rights management, or business inquiries, message our team directly via our official Facebook page.</p>
+<a href="https://facebook.com" target="_blank" class="cta" data-ar="راسلنا على فيسبوك الآن" data-en="Message Us on Facebook">Message Us on Facebook</a>
+</div>
+</section>
+
+<footer>© 2026 VIP Management Partners - Digital Media Network. All Rights Reserved.</footer>
+
+<script>
+let lang='en';
+function toggleLang(){
+lang=lang==='en'?'ar':'en';
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+document.getElementById('lBtn').innerText=lang==='ar'?'English':'عربي';
+document.querySelectorAll('[data-ar]').forEach(e=>e.innerText=e.getAttribute('data-'+lang));
+}
+</script>
+</body>
+</html>
